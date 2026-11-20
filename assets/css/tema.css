@@ -11,8 +11,8 @@
 
 :root {
     /* Cielo: sfondo a gradiente delle pagine con contenitore bianco */
-    --wc-cielo-alto: #e8f9ff;
-    --wc-cielo-basso: #85e2ff;
+    --wc-cielo-alto:#ca6fe6;
+    --wc-cielo-basso: #f8e17a;
 
 
     /* Colori dei punteggi: bene, medio, male (valgono per tutte le pagine) */
