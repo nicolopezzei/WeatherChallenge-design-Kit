@@ -8,10 +8,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Raleway:wght@700;800;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style_app.css">
-    <link rel="stylesheet" href="assets/css/style_dashboard.css">
-    <link rel="stylesheet" href="assets/css/tema.css">
-    <link rel="stylesheet" href="assets/css/kit_statico.css">
+    <link rel="stylesheet" href="static/assets/css/style_app.css">
+    <link rel="stylesheet" href="static/assets/css/style_dashboard.css">
+    <link rel="stylesheet" href="static/assets/css/tema.css">
+    <link rel="stylesheet" href="static/assets/css/kit_statico.css">
 </head>
 <body class="bg-light">
     <!-- Intestazione. Nel sito vero è utils/header.php: qui è riscritta a mano -->
@@ -105,7 +105,7 @@
             </div>
          
             <div style="text-align: center;" >
-                <img src="assets/img/predictions/sunny.svg" alt="sunny" width="100px"  >
+                <img src="static/assets/img/predictions/sunny.svg" alt="sunny" width="100px"  >
                 <h1 class="dash-title" style="font-family:'Raleway',sans-serif;font-weight:bold;color:#333;"> 17°C</h1> 
 
                 <div style="height:20px">
@@ -152,7 +152,7 @@
                 <div id="list-wrap" class="visible">
                     <div class="result-list">
                     <div class="upcoming-label">🔮 Prossimi giorni — tocca per inserire</div>
-                    <a href="insert-forecast.html" class="result-card future">
+                    <a href="templates/insert-forecast.html" class="result-card future">
                         <div class="card-date"><span class="day-num">23</span><span class="day-name">Ven</span></div>
                         <div class="card-divider"></div>
                         <div class="card-body">
@@ -161,7 +161,7 @@
                         </div>
                         <div class="card-badge future-badge">+ Aggiungi</div>
                     </a>
-                    <a href="insert-forecast.html" class="result-card future">
+                    <a href="templates/insert-forecast.html" class="result-card future">
                         <div class="card-date"><span class="day-num">24</span><span class="day-name">Sab</span></div>
                         <div class="card-divider"></div>
                         <div class="card-body">
@@ -170,7 +170,7 @@
                         </div>
                         <div class="card-badge future-badge">+ Aggiungi</div>
                     </a>
-                    <a href="insert-forecast.html" class="result-card future">
+                    <a href="templates/insert-forecast.html" class="result-card future">
                         <div class="card-date"><span class="day-num">25</span><span class="day-name">Dom</span></div>
                         <div class="card-divider"></div>
                         <div class="card-body">
@@ -179,7 +179,7 @@
                         </div>
                         <div class="card-badge future-badge">+ Aggiungi</div>
                     </a>
-                    <a href="insert-forecast.html" class="result-card future">
+                    <a href="templates/insert-forecast.html" class="result-card future">
                         <div class="card-date"><span class="day-num">26</span><span class="day-name">Lun</span></div>
                         <div class="card-divider"></div>
                         <div class="card-body">
@@ -278,7 +278,7 @@
         </div>
     <!-- Barra in basso: si vede solo su telefono (larghezza fino a 768px) -->
     <nav class="bottom-nav" aria-label="Navigazione">
-        <a href="menu.html" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
+        <a href="templates/menu.html" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
         <div class="dropdown">
             <button class="bn-profile" type="button"><span class="avatar avatar-sm">M</span><span class="bn-label">Mario Rossi</span></button>
         </div>
