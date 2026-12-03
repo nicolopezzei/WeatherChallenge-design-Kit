@@ -8,10 +8,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Raleway:wght@700;800;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/kit_statico.css')}}">
     <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_app.css')}}">
     <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_dashboard.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_forecast_resources.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_history_forecast.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_insert_forecast.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_login.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_menu.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_ranking.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_video.css')}}">
     <link rel="stylesheet" href="{{url_for('static', filename='assets/css/tema.css')}}">
-    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/kit_statico.css')}}">
+
 </head>
 <body class="bg-light">
     <header class="header py-3">
@@ -21,9 +29,5 @@
             <button class="btn btn-light dropdown-toggle" type="button"><span class="avatar">M</span>Mario Rossi</button>
         </div>
     </header>
-
-    <div class="cloud small"></div>
-    <div class="cloud medium"></div>
-    <div class="cloud large"></div>
-    {% block contenuto %}{% endblock %}
+    {% block contenuto %}{% endblock %}  
 </body>
