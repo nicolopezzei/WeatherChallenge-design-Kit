@@ -8,14 +8,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Raleway:wght@700;800;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/assets/css/style_app.css">
-    <link rel="stylesheet" href="static/assets/css/tema.css">
-    <link rel="stylesheet" href="static/assets/css/kit_statico.css">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_app.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/tema.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/kit_statico.css')}}">
 </head>
 <body class="bg-light">
     <!-- Intestazione. Nel sito vero è utils/header.php: qui è riscritta a mano -->
     <header class="header py-3">
-        <a href="templates/menu.html" class="btn btn-outline-primary btn-menu d-none d-md-block">☰ <span class="menu-label">Menu</span></a>
+        <a href="{{url_for('menu')}}" class="btn btn-outline-primary btn-menu d-none d-md-block">☰ <span class="menu-label">Menu</span></a>
         <h1 class="site-title">WeatherChallenge ⛅</h1>
         <div class="dropdown">
             <button class="btn btn-light dropdown-toggle" type="button"><span class="avatar">M</span>Mario Rossi</button>
@@ -51,7 +51,7 @@
 
     <!-- Barra in basso: si vede solo su telefono (larghezza fino a 768px) -->
     <nav class="bottom-nav" aria-label="Navigazione">
-        <a href="templates/menu.html" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
+        <a href="{{url_for('menu')}}" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
         <div class="dropdown">
             <button class="bn-profile" type="button"><span class="avatar avatar-sm">M</span><span class="bn-label">Mario Rossi</span></button>
         </div>

@@ -8,15 +8,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Raleway:wght@700;800;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/assets/css/style_app.css">
-    <link rel="stylesheet" href="static/assets/css/style_history_forecast.css">
-    <link rel="stylesheet" href="static/assets/css/tema.css">
-    <link rel="stylesheet" href="static/assets/css/kit_statico.css">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_app.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/style_history_forecast.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/tema.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='assets/css/kit_statico.css')}}">
 </head>
 <body class="bg-light">
     <!-- Intestazione. Nel sito vero è utils/header.php: qui è riscritta a mano -->
     <header class="header py-3">
-        <a href="templates/menu.html" class="btn btn-outline-primary btn-menu d-none d-md-block">☰ <span class="menu-label">Menu</span></a>
+        <a href="{{url_for('menu')}}" class="btn btn-outline-primary btn-menu d-none d-md-block">☰ <span class="menu-label">Menu</span></a>
         <h1 class="site-title">WeatherChallenge ⛅</h1>
         <div class="dropdown">
             <button class="btn btn-light dropdown-toggle" type="button"><span class="avatar">M</span>Mario Rossi</button>
@@ -43,13 +43,13 @@
                                     <td>22/10/2026</td><td>14.5</td><td>6.0</td><td>⛅</td><td>🌧️</td>
                                     <td>Non disponibile</td>
                                     <td>Non disponibile</td>
-                                    <td></td><td><a href="insert-forecast.html" class="btn btn-primary btn-sm me-1">Modifica</a><a href="#" class="btn btn-danger btn-sm">Elimina</a></td><td>Non disponibile</td>
+                                    <td></td><td><a href="{{url_for('insertforecast')}}" class="btn btn-primary btn-sm me-1">Modifica</a><a href="#" class="btn btn-danger btn-sm">Elimina</a></td><td>Non disponibile</td>
                                 </tr>
                                 <tr>
                                     <td>21/10/2026</td><td>16.0</td><td>7.5</td><td>☀️</td><td>☀️</td>
                                     <td>Non disponibile</td>
                                     <td>Non disponibile</td>
-                                    <td></td><td><a href="insert-forecast.html" class="btn btn-primary btn-sm me-1">Modifica</a><a href="#" class="btn btn-danger btn-sm">Elimina</a></td><td>Non disponibile</td>
+                                    <td></td><td><a href="{{url_for('insertforecast')}}" class="btn btn-primary btn-sm me-1">Modifica</a><a href="#" class="btn btn-danger btn-sm">Elimina</a></td><td>Non disponibile</td>
                                 </tr>
                                 <tr>
                                     <td>18/10/2026</td><td>15.2</td><td>6.8</td><td>☀️</td><td>⛅</td>
@@ -83,7 +83,7 @@
                                 <div class="f-card-item"><label>Temp. Max</label><span class="temp-max">14.5°C</span></div>
                                 <div class="f-card-item"><label>Temp. Min</label><span class="temp-min">6.0°C</span></div>
                             </div>
-                            <div class="f-card-actions"><a href="insert-forecast.html" class="btn btn-primary btn-sm">✏️ Modifica</a><a href="#" class="btn btn-danger btn-sm">🗑️ Elimina</a></div>
+                            <div class="f-card-actions"><a href="{{url_for('insertforecast')}}" class="btn btn-primary btn-sm">✏️ Modifica</a><a href="#" class="btn btn-danger btn-sm">🗑️ Elimina</a></div>
                         </div>
                         <div class="f-card">
                             <div class="f-card-top"><span class="f-card-date">21/10/2026</span><span class="f-acc-badge gray">In attesa</span></div>
@@ -93,7 +93,7 @@
                                 <div class="f-card-item"><label>Temp. Max</label><span class="temp-max">16.0°C</span></div>
                                 <div class="f-card-item"><label>Temp. Min</label><span class="temp-min">7.5°C</span></div>
                             </div>
-                            <div class="f-card-actions"><a href="insert-forecast.html" class="btn btn-primary btn-sm">✏️ Modifica</a><a href="#" class="btn btn-danger btn-sm">🗑️ Elimina</a></div>
+                            <div class="f-card-actions"><a href="{{url_for('insertforecast')}}" class="btn btn-primary btn-sm">✏️ Modifica</a><a href="#" class="btn btn-danger btn-sm">🗑️ Elimina</a></div>
                         </div>
                         <div class="f-card">
                             <div class="f-card-top"><span class="f-card-date">18/10/2026</span><span class="f-acc-badge green">93.4%</span></div>
@@ -139,7 +139,7 @@
 
     <!-- Barra in basso: si vede solo su telefono (larghezza fino a 768px) -->
     <nav class="bottom-nav" aria-label="Navigazione">
-        <a href="templates/menu.html" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
+        <a href="{{url_for('menu')}}" class="bn-menu"><span class="bn-icon">☰</span><span>Menu</span></a>
         <div class="dropdown">
             <button class="bn-profile" type="button"><span class="avatar avatar-sm">M</span><span class="bn-label">Mario Rossi</span></button>
         </div>
